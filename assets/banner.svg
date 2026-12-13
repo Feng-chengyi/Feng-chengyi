@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="冯程羿 Feng">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Feng-chengyi">
   <rect width="1200" height="320" fill="#FAFAF8"/>
   <circle cx="112" cy="96" r="5" fill="#1F6F4A"/>
   <text x="132" y="102" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" letter-spacing="3" fill="#8A8782">AI 产品经理方向</text>
-  <text x="108" y="182" font-family="Georgia, 'Songti SC', 'STSong', 'SimSun', serif" font-size="64" font-weight="600" fill="#1A1A1A">冯程羿 <tspan font-size="40" fill="#55534E">Feng</tspan></text>
+  <text x="108" y="182" font-family="Georgia, 'Songti SC', 'STSong', 'SimSun', serif" font-size="64" font-weight="600" fill="#1A1A1A">Feng-chengyi</text>
   <line x1="112" y1="216" x2="172" y2="216" stroke="#1F6F4A" stroke-width="2"/>
   <text x="108" y="262" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" fill="#55534E">在学着把 AI 做成好用的产品。</text>
 </svg>
