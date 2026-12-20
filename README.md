@@ -29,6 +29,7 @@ AI 答不上来的时候，诚实说「不知道」，比编一个听起来很�
 <!-- OSS-LOG:START -->
 | 日期 | 仓库 & PR/Issue | 状态 | 贡献 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [MayuriBarmade/OpenSOC-Toolkit PR #4](https://github.com/MayuriBarmade/OpenSOC-Toolkit/pull/4) | 🔍 Review 中 | test(ioc): expand normalization boundary tests (IPv6, mixed-case domains, malformed input) |
 | 2026-12-13 | [vibrantlabsai/ragas PR #3243](https://github.com/vibrantlabsai/ragas/pull/3243) | 🔍 Review 中 | 修复 RankingMetric.get_correlation 长度不等静默截断，补长度/非空校验与测试 |
 | 2026-12-13 | [vibrantlabsai/ragas issue #3242](https://github.com/vibrantlabsai/ragas/issues/3242) | 已报告 | 自行审计发现并报告 RankingMetric.get_correlation 静默截断、可能报出假满分 |
 | 2026-12-13 | [vibrantlabsai/ragas PR #3226](https://github.com/vibrantlabsai/ragas/pull/3226) | 评论参与 | 补充 MSELoss 双空列表边界（除零 / 静默返回 0.0），获 PR 作者认可 |
