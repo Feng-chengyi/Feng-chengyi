@@ -23,6 +23,15 @@ END = "<!-- OSS-LOG:END -->"
 # Entries that are not PRs authored by Feng, kept manually and merged in.
 STATIC_ENTRIES = [
     {
+        "date": "2026-12-16",
+        "_sort": "2026-12-16T01:47:54Z",
+        "repo": "vercel-labs/ui",
+        "label": "issue #2291",
+        "url": "https://github.com/vercel-labs/ui/issues/2291",
+        "status": "✅ 已采纳修复",
+        "contribution": "报告自发现的 emoji 模糊匹配高亮拆半 bug，维护者 shadcn 当日修复关闭",
+    },
+    {
         "date": "2026-12-13",
         "_sort": "2026-12-13T11:06:55Z",
         "repo": "vibrantlabsai/ragas",
