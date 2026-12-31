@@ -29,6 +29,7 @@ AI 答不上来的时候，诚实说「不知道」，比编一个听起来很�
 <!-- OSS-LOG:START -->
 | 日期 | 仓库 & PR/Issue | 状态 | 贡献 |
 | --- | --- | --- | --- |
+| 2026-12-31 | [StanislavV01/pdfctx PR #34](https://github.com/StanislavV01/pdfctx/pull/34) | 🔍 Review 中 | fix(metrics): parse negative amounts written as $-1,577 |
 | 2026-12-28 | [mirabase/mirabase PR #659](https://github.com/mirabase/mirabase/pull/659) | 🔍 Review 中 | fix(retrieval-policy): parse MIRABASE_RERANK_MIN_SCORE as a whole string |
 | 2026-12-19 | [MayuriBarmade/OpenSOC-Toolkit PR #4](https://github.com/MayuriBarmade/OpenSOC-Toolkit/pull/4) | 🔍 Review 中 | test(ioc): expand normalization boundary tests (IPv6, mixed-case domains, malformed input) |
 | 2026-12-16 | [vercel-labs/ui issue #2291](https://github.com/vercel-labs/ui/issues/2291) | ✅ 已采纳修复 | 报告自发现的 emoji 模糊匹配高亮拆半 bug，维护者 shadcn 当日修复关闭 |
