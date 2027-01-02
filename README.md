@@ -1,28 +1,35 @@
 <p>
-  <img src="assets/banner.svg" alt="Feng-chengyi" width="100%" />
+  <img src="assets/banner.svg" alt="Feng — Building AI applications that ship" width="100%" />
 </p>
 
-我是 Feng，计算机本科出身，写过银行支付系统中间件，也做过企业 AI 知识库。现在正往 AI 产品经理的方向走——比起某个具体的技术栈，我更关心一件事：AI 产品怎么才能变得可信、好用，让人愿意把重要的事交给它。
+我是 Feng，计算机本科出身，写过服务 30 多家银行的支付系统，也做过企业 AI 知识库。现在两条线一起走：**AI 应用开发**和 **AI 产品**。说到底是同一件事——把大模型接进真实业务系统，做成能演示、能评测、出了问题能讲清为什么的东西。
 
-## 最近在做
+比起追某个具体的技术栈，我更关心 AI 产品怎么变得可信：答不上来的时候诚实说不知道，答得上来的时候拿得出处。
 
-- [PayKnow AI](https://github.com/Feng-chengyi/payknow-ai)：一个企业知识库助手的产品设计与开源实践，正在慢慢把它做成能跑的东西。
-- 给 AI 评测和开源项目提 PR，享受发现一个小问题、把它修好的过程。
-- 跟进 Agent 与大模型应用的新玩法，看看哪些真的能变成产品，哪些只是热闹。
-
-## 做产品时，我常想三件事
-
-AI 答不上来的时候，诚实说「不知道」，比编一个听起来很对的答案重要得多。
-
-评测先于功能。没有度量，就没有迭代，只剩感觉。
-
-好产品是删出来的。每多一个功能，都要有人为它付出理解成本。
+| 在做 | 在学 | 在找 |
+| --- | --- | --- |
+| AgentForge —— 一个带评测门禁和工具风控的 Agent Harness，正在搭 | Agent 编排、RAG 全链路、LLM 评测，逐日推进中 | AI 应用开发 / AI 产品机会，偏好粤港澳大湾区 |
 
 ## 做过的东西
 
-- **[PayKnow AI 知付助手](https://github.com/Feng-chengyi/payknow-ai)** — 因为银行运营同事查一份支付规则，不该像考古。
-- **[MyResume](https://github.com/Feng-chengyi/MyResume)** — 因为改一版简历，不该先注册、付费、再把个人信息交出去。[在线试试](https://myresume12138.netlify.app/)
-- **[Fantacy Todo List](https://github.com/Feng-chengyi/fantacy-todo-list)** — 因为待办工具应该安静、本地、没有广告，最好还有只桌宠陪你。
+**[PayKnow AI 知付助手](https://github.com/Feng-chengyi/payknow-ai)** —— 面向银行支付运营的企业知识库助手。
+回答带引用出处、可以点开核对原文；置信度低时转人工，不硬编答案。45 条评测用例真跑全过；后端是 Spring Boot，带角色权限和审计日志，网页端可以填自己的 API 直接试。[在线试试](https://payknow-ai.netlify.app/)
+
+**[MyResume](https://github.com/Feng-chengyi/MyResume)** —— 本地优先的在线简历工具。
+不用注册，编辑和导出都在浏览器本地完成，数据不上传；分享链接是不可猜测的短链，7 天过期、可即时销毁。后来把本地版做成 AI agent skill 上架 [Agensi](https://www.agensi.io/skills/myresume-clean-local-resume-your-data-never-leaves)，定价 $4.99。[在线试试](https://myresume12138.netlify.app/)
+
+**[Fantacy Todo List](https://github.com/Feng-chengyi/fantacy-todo-list)** —— Electron + React + TypeScript 桌面待办应用。
+本地文件存储，零遥测，带一只桌宠。已发布 v3.2.0 Windows 安装包。
+
+另外打过一场 Kaggle 提示词攻击检测，公开榜第 2 名；平时给开源项目读代码、找静默错误、提 PR——下面是日志。
+
+## 我在意的事
+
+**01 · 诚实比流畅重要。** AI 答不上来时说「不知道」，比编一个听起来很对的答案重要得多。低置信转人工、引用可核查，都是为这件事付的工程成本。
+
+**02 · 评测先于功能。** 没有度量就没有迭代，只剩感觉。先有评测集，再谈优化；分数涨了也要问是真涨还是过拟合。
+
+**03 · 好产品是删出来的。** 每多一个功能，都要有人为它付出理解成本。删不掉的，才是核心。
 
 ## 开源日志
 
@@ -43,4 +50,4 @@ AI 答不上来的时候，诚实说「不知道」，比编一个听起来很�
 
 ---
 
-正在寻找 AI 产品经理方向的机会，偏好粤港澳大湾区。欢迎交流，尤其是「怎么让 AI 产品值得信任」这个问题。
+正在寻找 AI 应用开发 / AI 产品方向的机会，偏好粤港澳大湾区。欢迎交流，尤其是「怎么让 AI 产品值得信任」这个问题。
