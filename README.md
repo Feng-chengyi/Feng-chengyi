@@ -36,6 +36,7 @@
 <!-- OSS-LOG:START -->
 | 日期 | 仓库 & PR/Issue | 状态 | 贡献 |
 | --- | --- | --- | --- |
+| 2027-01-02 | [GoogleCloudPlatform/knowledge-compiler PR #79](https://github.com/GoogleCloudPlatform/knowledge-compiler/pull/79) | 🔍 Review 中 | fix(wikiskill_eval): reject duplicate eval case ids instead of silently overwriting results |
 | 2026-12-31 | [StanislavV01/pdfctx PR #34](https://github.com/StanislavV01/pdfctx/pull/34) | 🔍 Review 中 | fix(metrics): parse negative amounts written as $-1,577 |
 | 2026-12-28 | [mirabase/mirabase PR #659](https://github.com/mirabase/mirabase/pull/659) | 🔍 Review 中 | fix(retrieval-policy): parse MIRABASE_RERANK_MIN_SCORE as a whole string |
 | 2026-12-19 | [MayuriBarmade/OpenSOC-Toolkit PR #4](https://github.com/MayuriBarmade/OpenSOC-Toolkit/pull/4) | 🔍 Review 中 | test(ioc): expand normalization boundary tests (IPv6, mixed-case domains, malformed input) |
