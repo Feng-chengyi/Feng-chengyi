@@ -1,8 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Feng-chengyi">
-  <rect width="1200" height="320" fill="#FAFAF8"/>
-  <circle cx="112" cy="96" r="5" fill="#1F6F4A"/>
-  <text x="132" y="102" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" letter-spacing="3" fill="#8A8782">AI 产品经理方向</text>
-  <text x="108" y="182" font-family="Georgia, 'Songti SC', 'STSong', 'SimSun', serif" font-size="64" font-weight="600" fill="#1A1A1A">Feng-chengyi</text>
-  <line x1="112" y1="216" x2="172" y2="216" stroke="#1F6F4A" stroke-width="2"/>
-  <text x="108" y="262" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" fill="#55534E">在学着把 AI 做成好用的产品。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Feng — Building AI applications that ship">
+  <rect width="1200" height="360" fill="#FAF7F1"/>
+  <!-- top rule with index -->
+  <line x1="72" y1="56" x2="1128" y2="56" stroke="#1A1815" stroke-width="1"/>
+  <text x="72" y="42" font-family="Georgia, 'Songti SC', serif" font-size="15" letter-spacing="4" fill="#8A8378">FENG-CHENGYI</text>
+  <text x="1128" y="42" text-anchor="end" font-family="Georgia, serif" font-size="15" letter-spacing="4" fill="#8A8378">EST. GUANGDONG · CN</text>
+
+  <!-- name -->
+  <text x="68" y="196" font-family="Georgia, 'Songti SC', 'STSong', serif" font-size="118" font-weight="600" fill="#1A1815">Feng</text>
+  <!-- red seal -->
+  <g transform="translate(356,116)">
+    <rect width="52" height="52" rx="4" fill="#C0392B"/>
+    <text x="26" y="37" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#FAF7F1">F.</text>
+  </g>
+
+  <!-- vertical text, right -->
+  <text font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#55504A">
+    <tspan x="1087" y="102">产</tspan><tspan x="1087" y="128">品</tspan><tspan x="1087" y="154">判</tspan><tspan x="1087" y="180">断</tspan>
+  </text>
+  <circle cx="1095" cy="198" r="3" fill="#C0392B"/>
+  <text font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#55504A">
+    <tspan x="1087" y="226">工</tspan><tspan x="1087" y="252">程</tspan><tspan x="1087" y="278">落</tspan><tspan x="1087" y="304">地</tspan>
+  </text>
+  <line x1="1048" y1="84" x2="1048" y2="312" stroke="#D8D0C2" stroke-width="1"/>
+
+  <!-- tagline -->
+  <text x="72" y="256" font-family="Georgia, 'Songti SC', serif" font-size="34" font-style="italic" fill="#1A1815">Building AI applications <tspan fill="#C0392B">that ship.</tspan></text>
+  <text x="72" y="300" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" fill="#55504A">把大模型接进真实业务系统——能演示、能评测、能讲清取舍。</text>
+
+  <!-- bottom rule -->
+  <line x1="72" y1="330" x2="1128" y2="330" stroke="#1A1815" stroke-width="1"/>
 </svg>
